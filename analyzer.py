@@ -1,6 +1,6 @@
-# A function that takes a list of strings and returns only the ones containing the word "AI"
+# A function that takes a list of strings and returns only the ones containing the word "AI" or "Artificial Intelligence" (case-insensitive)
 def filter_ai_strings(strings):   
-    return [s for s in strings if "AI" in s]
+    return [s for s in strings if "ai" in s.lower() or "artificial intelligence" in s.lower()]
 
 
 # Generate sample strings and test the filter
